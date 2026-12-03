@@ -1,0 +1,27 @@
+{
+ "id": 44506,
+ "customer_id": "185565286518245316",
+ "snap_customer": "185565286518245316",
+ "captured_at": "2026-12-02T16:33:42.661Z",
+ "captured_by": "a7935129",
+ "vars": {
+  "brandname": "Poppy Hills",
+  "city": "Pebble Beach",
+  "company_name": "Poppy Hills Gc",
+  "customer_number": "0182941",
+  "establishyear": "1986",
+  "primarycolor": "#ffffff",
+  "region": "00",
+  "secondarycolor": "#ffffff",
+  "state": "California",
+  "tagline": "Golf Course"
+ },
+ "custom_fields": "array(0)",
+ "logosShape": "object{dark,light}",
+ "logoIds": [
+  "?",
+  "?"
+ ],
+ "assignmentsShape": "object{dark,light}",
+ "logoVarKeys": []
+}

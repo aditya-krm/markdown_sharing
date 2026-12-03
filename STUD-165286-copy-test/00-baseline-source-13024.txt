@@ -1,0 +1,13 @@
+{'id': 13024, 'name': '2027 Golf Catalog // Cold Weather Scorecard', 'own': False, 'edit': True, 'pub': True, 'cust': None, 'hasSnap': False, 'parent': None, 'knit': False, 'status': 'published'}
+GC686             v7940  656313f3bb.jpg  n=1 35.4/58.2/30/14.7                      ownerPP=True   override=False
+GC775             v7939  efc351ff23.jpg  n=1 35.4/58.4/30/14.3                      ownerPP=False  override=True
+GC725-CW2703      v5107  72ead02b1b.jpg  n=2 38.2/62.3/24.7/10 + 30.7/44.7/38.8/11.9 ownerPP=True   override=False
+GC666-CW2704      v7938  2f62a3f022.jpg  n=1 35.4/62.5/30/14.7                      ownerPP=True   override=False
+GC669             v7937  ad6acea70e.jpg  n=1 35.4/62.5/30/15.5                      ownerPP=False  override=True
+GC132             v8886  cc9b54495e.jpg  n=2 35.5/62.8/29/14.5 + 27.6/44.1/45/11.3  ownerPP=False  override=True
+GC473             v7934  8ef9e64de9.jpg  n=2 35.5/62.8/30/15.3 + 27.5/43.9/44.9/16.2 ownerPP=True   override=False
+GC501             v7936  a0086996e6.jpg  n=2 35/62.7/30/14.7 + 27.9/42.2/44.2/13.7  ownerPP=True   override=False
+GC575-CW2709      v7933  8ec9db39de.jpg  n=2 35.6/62/30/15.9 + 28.2/42.8/43.8/14.5  ownerPP=True   override=False
+CW2710            v7932  ae4f01c624.jpg  n=2 35.2/63.1/30/13.9 + 28.1/43.7/43.8/12.1 ownerPP=True   override=False
+GC483             v7931  2819ec7eee.jpg  n=1 35.6/60.2/30/17.3                      ownerPP=True   override=False
+GC115             v7930  493a8ac71d.jpg  n=1 35.2/60/30/14.1                        ownerPP=False  override=True
