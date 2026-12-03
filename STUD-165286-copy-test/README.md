@@ -118,4 +118,3 @@ Both were created 16 Nov (before the fix) as copies of 13024. Checked against th
 1. **Which scorecard did Kristine actually reopen?** I still don't have the collection id. If it is a copy made before 19 Nov, it is one of the 239 above.
 2. **Backfill or re-save?** See the caveat above.
 3. **Should a view switch really drop the copied size?** It follows the code comment ("a placement copied from the owner belongs to the previous view"), but the user sees a size change they did not ask for.
-4. Frontend PR #3883 is titled STUD-165286 but fixes hat fonts on the Cold Weather Scorecard. It should be moved to the right card (I can't do that from here).
